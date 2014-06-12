@@ -1,4 +1,4 @@
-## Naming:
+> ## Naming:
 ### General(these apply unless stated otherwise):
 * camelCase
 * Fully spelled out unless on list of acceptable abbreviations
