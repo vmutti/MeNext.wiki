@@ -15,32 +15,41 @@
 * Example:
   * `_submitterId`
   * `_db`
-Functions:
-Nothing special
-Example:
-logIn()
-createAccount()
-Spacing:
-Two spaces
-Space after comma
-Functions:
-Space between words
-No space between function name and parenthesis
-Curly brackets on same line as function declaration
-Split lines between arguments if there are many.
-Function declaration examples:
-function functionName($arg1){
-  contents of the function;
-}
+### Functions:
+* Nothing special
+* Example:
+  * `logIn()`
+  * `createAccount()`
+## Spacing:
+* Two spaces
+* Space after comma
+## Functions:
+* Space between words
+* No space between function name and parenthesis
+* Curly brackets on same line as function declaration
+* Split lines between arguments if there are many.
+* Function declaration examples:
+`function functionName($arg1){
 
-function functionName2($arg1,
+  contents of the function;
+
+}`
+
+`function functionName2($arg1,
+
   $arg2,
+
   $arg3,
+
   $arg4,
+
   $arg5
+
 ){
+
   contents;
-}
+
+}`
 MySQL:
 Use PDO’s
 Only PDO’s
