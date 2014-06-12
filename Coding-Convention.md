@@ -30,25 +30,16 @@
 * Split lines between arguments if there are many.
 * Function declaration examples:
 `function functionName($arg1){
-
   contents of the function;
-
 }`
 
 `function functionName2($arg1,
-
   $arg2,
-
   $arg3,
-
   $arg4,
-
   $arg5
-
 ){
-
   contents;
-
 }`
 MySQL:
 Use PDO’s
