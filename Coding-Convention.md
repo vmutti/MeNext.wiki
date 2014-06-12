@@ -4,6 +4,7 @@
 * Fully spelled out unless on list of acceptable abbreviations
 * Descriptive
 * Specific (ie. youtubeVideo instead of video)
+
 ### Classes:
 * All uppercase
 * Example:
@@ -15,14 +16,17 @@
 * Example:
   * `_submitterId`
   * `_db`
+
 ### Functions:
 * Nothing special
 * Example:
   * `logIn()`
   * `createAccount()`
+
 ## Spacing:
 * Two spaces
 * Space after comma
+
 ## Functions:
 * Space between words
 * No space between function name and parenthesis
