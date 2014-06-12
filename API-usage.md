@@ -12,7 +12,7 @@
 
 #### Example:
 ```json
-{'action':'listVideos'}
+{"action":"listVideos"}
  ```
 
 ### Returns:
@@ -41,7 +41,7 @@
 
 #### Example:
 ```json
-{'action':'getCurrentVideo'}
+{"action":"getCurrentVideo"}
  ```
 
 ### Returns:
@@ -73,7 +73,7 @@
 
 #### Example:
 ```json
-{'action':'register', 'username':'josh', 'password':'sw@g4dAyz'}
+{"action":"register","username":"josh", "password":"sw@g4dAyz"}
  ```
 
 ### Returns:
