@@ -16,7 +16,7 @@
  ```
 
 ### Returns:
-* An JSON encoded array of associative arrays with the following key-value pairs:
+* A JSON encoded array of associative arrays describing videos queued to play with the following key-value pairs:
   * youtubeId:
     * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
   * title:
@@ -31,6 +31,33 @@
 [{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"},
 {"youtubeId":"DfFUjGwvfrU","title":"Say Anything - Hebrews W\/ Lyrics","submissionId":"2","username":"admin"},
 {"youtubeId":"W45DRy7M1no","title":"Boom Goes the Dynamite","submissionId":"3","username":"admin"}]
+```
+
+## getCurrentVideo:
+### Takes:
+* action:
+  * getCurrentVideo
+* token(see General)
+
+#### Example:
+```json
+{'action':'getCurrentVideo'}
+ ```
+
+### Returns:
+* A JSON encoded associative array with the following key-value pairs:
+  * youtubeId:
+    * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
+  * title:
+    * The title for a video.
+  * submissionId:
+    * The unique id for a video in the MeNext database.
+  * username:
+    * The username of the user that submitted the video to MeNext
+* Example:
+
+```json
+{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"}
 ```
 
 # POST Requests:
