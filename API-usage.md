@@ -104,8 +104,7 @@
  ```
 
 ### Returns:
-* Creates an account with the data provided
-* Logs into the account that was created
+* Logs into an account.
 * A JSON encoded associative array with the following key-value pairs:
   * token:
     * The Session ID of the session maintaining the user data if the operation was successful.
@@ -113,4 +112,27 @@
 * Example:
 ```json
 {"token":"asdf1234"}
+```
+
+## addVideo:
+### Takes:
+* action:
+  * "addVideo"
+* youtubeId
+  * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
+
+#### Example:
+```json
+{"action":"addVideo","youtubeId":"Du0XUOEIQ7Y"}
+ ```
+
+### Returns:
+* Adds a video to the MeNext database.
+* A JSON encoded associative array with the following key-value pairs:
+  * status:
+    * "success" if the operation was successfull
+    * -1 if the Youtube ID received was not a valid Youtube ID.
+* Example:
+```json
+{"status":"success"}
 ```
