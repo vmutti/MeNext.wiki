@@ -1,4 +1,4 @@
-> ## Naming:
+## Naming:
 ### General(these apply unless stated otherwise):
 * camelCase
 * Fully spelled out unless on list of acceptable abbreviations
@@ -29,11 +29,9 @@
 * Curly brackets on same line as function declaration
 * Split lines between arguments if there are many.
 * Function declaration examples:
-`
-function functionName($arg1){
-  contents of the function;
-}
-`
+`function functionName($arg1){\n
+  contents of the function;\n
+}`
 
 `
 function functionName2($arg1,
