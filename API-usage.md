@@ -61,3 +61,31 @@
 ```
 
 # POST Requests:
+## register:
+### Takes:
+* action:
+  * register
+* username:
+  * username of the account to create
+* password:
+  * password of the account to create
+* token(see General)
+
+#### Example:
+```json
+{'action':'register', 'username':'josh', 'password':'sw@g4dAyz'}
+ ```
+
+### Returns:
+* Creates an account with the data provided
+* A JSON encoded associative array with the following key-value pairs:
+  * registerStat:
+    * "success" if the operation was successfull
+    * "alreadyExists" if the user already exists in the database
+  * token:
+    * The Session ID of the session maintaining the user data if the operation was successful.
+    * "-1" if the operation was unsuccessful.
+* Example:
+```json
+{"registerStat":"success","token":"asdf1234"}
+```
