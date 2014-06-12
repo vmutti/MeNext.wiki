@@ -64,12 +64,11 @@
 ## register:
 ### Takes:
 * action:
-  * register
+  * "register"
 * username:
   * username of the account to create
 * password:
   * password of the account to create
-* token(see General)
 
 #### Example:
 ```json
@@ -88,4 +87,30 @@
 * Example:
 ```json
 {"registerStat":"success","token":"asdf1234"}
+```
+
+## login:
+### Takes:
+* action:
+  * "login"
+* username:
+  * username of the account to log into
+* password:
+  * password of the account to log into
+
+#### Example:
+```json
+{"action":"login","username":"josh", "password":"sw@g4dAyz"}
+ ```
+
+### Returns:
+* Creates an account with the data provided
+* Logs into the account that was created
+* A JSON encoded associative array with the following key-value pairs:
+  * token:
+    * The Session ID of the session maintaining the user data if the operation was successful.
+    * "-1" if the operation was unsuccessful.
+* Example:
+```json
+{"token":"asdf1234"}
 ```
