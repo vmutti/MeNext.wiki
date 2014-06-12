@@ -136,3 +136,25 @@
 ```json
 {"status":"success"}
 ```
+
+## markVideoWatched:
+### Takes:
+* action:
+  * "markVideoWatched"
+* submissionId
+  * The submission ID of a video in the MeNext database
+
+#### Example:
+```json
+{"action":"markVideoWatched","submissionId":"4"}
+ ```
+
+### Returns:
+* Marks a video as watched in the database if the user is admin
+* A JSON encoded associative array with the following key-value pairs:
+  * status:
+    * "success" if the operation was successful
+* Example:
+```json
+{"status":"success"}
+```
