@@ -45,6 +45,7 @@ function functionName2($arg1,
   contents;
 }
 ```
+
 ## MySQL:
 * Use PDO’s
 * Only PDO’s
