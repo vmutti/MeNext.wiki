@@ -6,6 +6,13 @@
 # GET Requests:
 ## listVideos:
 ### Takes:
+* `action`:
+  * =`listVideos`
+* `token`(see General)
 ### Returns:
-
+* An JSON encoded array of associative arrays with the following key-value pairs:
+```json
+[{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"},{"youtubeId":"DfFUjGwvfrU","title":"Say Anything - Hebrews W\/ Lyrics","submissionId":"2","username":"admin"},{"youtubeId":"W45DRy7M1no","title":"Boom Goes the Dynamite","submissionId":"3","username":"admin"}]
+```
+* Example:
 # POST Requests:
