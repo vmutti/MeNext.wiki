@@ -158,3 +158,25 @@
 ```json
 {"status":"success"}
 ```
+
+## removeVideo:
+### Takes:
+* action:
+  * "removeVideo"
+* submissionId
+  * The submission ID of a video in the MeNext database
+
+#### Example:
+```json
+{"action":"removeVideo","submissionId":"4"}
+ ```
+
+### Returns:
+* Marks a video as removed in the database if the user is admin or the user is the submitter of the video
+* A JSON encoded associative array with the following key-value pairs:
+  * status:
+    * "success" if the operation was successful
+* Example:
+```json
+{"status":"success"}
+```
