@@ -30,12 +30,12 @@
 * Split lines between arguments if there are many.
 * Function declaration examples:
 ```php
-function functionName($arg1){\n
-  contents of the function;\n
+function functionName($arg1){
+  contents of the function;
 }
 ```
 
-`
+```php
 function functionName2($arg1,
   $arg2,
   $arg3,
@@ -44,13 +44,14 @@ function functionName2($arg1,
 ){
   contents;
 }
-`
-MySQL:
-Use PDO’s
-Only PDO’s
-Prepare a statement with the name $stmt
-Add a line to a query.  Space is cheap
-Example query:
+```
+## MySQL:
+* Use PDO’s
+* Only PDO’s
+* Prepare a statement with the name $stmt
+* Add a line to a query.  Space is cheap
+* Example query:
+```mysql
 	UPDATE
 	  Submission s,
 	  User u,
@@ -61,8 +62,9 @@ Example query:
 	  s.submissionId = :submissionId AND
 	  s.videoPartyId = vp.vpid AND
 	  u.userId = :userId;
-Sanitize any input string that does could possibly be dangerous
-When in doubt, sanitize it.  If it causes a problem, get a second opinion before you remove it.
+```
+* Sanitize any input string that does could possibly be dangerous
+* When in doubt, sanitize it.  If it causes a problem, get a second opinion before you remove it.
 PHP:
 All data requests come into handler.php, this sorts out what functions to runs and returns the JSON encoded results
 Return the string “success” if there is no meaningful and safe thing to return to the client after successful execution.
