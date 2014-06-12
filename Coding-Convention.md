@@ -66,7 +66,8 @@ function functionName2($arg1,
 ```
 * Sanitize any input string that does could possibly be dangerous
 * When in doubt, sanitize it.  If it causes a problem, get a second opinion before you remove it.
-## PHP:
+
+### PHP:
 * All data requests come into handler.php, this sorts out what functions to runs and returns the JSON encoded results
 * Return the string “success” if there is no meaningful and safe thing to return to the client after successful execution.
 * When things go wrong, return minimal information to the user.  Just failure or -1.  If there is information the client would need, send it but be careful
