@@ -6,16 +6,25 @@
 # GET Requests:
 ## listVideos:
 ### Takes:
-* `action = listVideos`
-* `token`(see General)
+* action:
+  * listVideos
+* token(see General)
 
 #### Example:
 ```json
 {'action':'listVideos'}
-```
+ ```
 
 ### Returns:
 * An JSON encoded array of associative arrays with the following key-value pairs:
+  * youtubeId:
+    * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
+  * title:
+    * The title for a video.
+  * submissionId:
+    * The unique id for a video in the MeNext database.
+  * username:
+    * The username of the user that submitted the video to MeNext
 * Example:
 
 ```json
