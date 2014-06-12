@@ -29,9 +29,11 @@
 * Curly brackets on same line as function declaration
 * Split lines between arguments if there are many.
 * Function declaration examples:
-`function functionName($arg1){\n
+```php
+function functionName($arg1){\n
   contents of the function;\n
-}`
+}
+```
 
 `
 function functionName2($arg1,
