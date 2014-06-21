@@ -8,11 +8,13 @@
 ### Takes:
 * action:
   * listVideos
+* partyId:
+  * The partyId of the party you are currently in.
 * token(see General)
 
 #### Example:
 ```json
-{"action":"listVideos"}
+{"action":"listVideos","partyId":"1"}
  ```
 
 ### Returns:
@@ -25,6 +27,7 @@
     * The unique id for a video in the MeNext database.
   * username:
     * The username of the user that submitted the video to MeNext
+
 * Example:
 
 ```json
@@ -37,11 +40,13 @@
 ### Takes:
 * action:
   * getCurrentVideo
+* partyId:
+  * The partyId of the party you are currently in.
 * token(see General)
 
 #### Example:
 ```json
-{"action":"getCurrentVideo"}
+{"action":"getCurrentVideo","partyId":"1"}
  ```
 
 ### Returns:
@@ -54,6 +59,7 @@
     * The unique id for a video in the MeNext database.
   * username:
     * The username of the user that submitted the video to MeNext
+
 * Example:
 
 ```json
@@ -120,10 +126,11 @@
   * "addVideo"
 * youtubeId
   * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
-
+* partyId:
+  * The partyId of the party you would like to add the video to.
 #### Example:
 ```json
-{"action":"addVideo","youtubeId":"Du0XUOEIQ7Y"}
+{"action":"addVideo","youtubeId":"Du0XUOEIQ7Y","partyId":"1"}
  ```
 
 ### Returns:
