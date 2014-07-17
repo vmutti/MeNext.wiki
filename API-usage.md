@@ -2,6 +2,8 @@
 * All Data requests go through handler.php
 * For testing purposes, you may use [this](http://vmutti.com/) which stays fairly up to date with the newest Github updates.
 * To maintain the session, either have cookies enabled or send the session id(see login) as either a POST or GET variable called `token`
+* In general, these functions will return a JSON associative array with an key called 'status' that will either have a value of 'success' or 'failed'
+* If the status is 'failed', there may also be an array with the key of 'errors' that contains a list (probably only with one value) of error messages describing what went wrong.
 
 # GET Requests:
 ## listVideos:
@@ -18,7 +20,7 @@
  ```
 
 ### Returns:
-* A JSON encoded array of associative arrays describing videos queued to play with the following key-value pairs:
+* An array of associative arrays describing videos queued to play with the following key-value pairs as the value associated with the 'videos' key in the main array:
   * youtubeId:
     * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
   * title:
@@ -31,9 +33,9 @@
 * Example:
 
 ```json
-[{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"},
+{"status":"success","videos":[{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"},
 {"youtubeId":"DfFUjGwvfrU","title":"Say Anything - Hebrews W\/ Lyrics","submissionId":"2","username":"admin"},
-{"youtubeId":"W45DRy7M1no","title":"Boom Goes the Dynamite","submissionId":"3","username":"admin"}]
+{"youtubeId":"W45DRy7M1no","title":"Boom Goes the Dynamite","submissionId":"3","username":"admin"}]}
 ```
 
 ## getCurrentVideo:
@@ -50,7 +52,7 @@
  ```
 
 ### Returns:
-* A JSON encoded associative array with the following key-value pairs:
+* An associative array with the following key-value pairs as the value associated with the 'video' key in the main array:
   * youtubeId:
     * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
   * title:
@@ -63,7 +65,7 @@
 * Example:
 
 ```json
-{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"}
+{"status":"success","":{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"}}
 ```
 
 # POST Requests:
