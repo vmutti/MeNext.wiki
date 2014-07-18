@@ -29,13 +29,19 @@
     * The unique id for a video in the MeNext database.
   * username:
     * The username of the user that submitted the video to MeNext
+  * rating:
+    * The total vote standing of the video
+  * userRating:
+    * The vote that the current user made on the video
+
+
 
 * Example:
 
 ```json
-{"status":"success","videos":[{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"},
-{"youtubeId":"DfFUjGwvfrU","title":"Say Anything - Hebrews W\/ Lyrics","submissionId":"2","username":"admin"},
-{"youtubeId":"W45DRy7M1no","title":"Boom Goes the Dynamite","submissionId":"3","username":"admin"}]}
+{"status":"success","videos":[{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin","rating":null,"userRating":null},
+{"youtubeId":"DfFUjGwvfrU","title":"Say Anything - Hebrews W\/ Lyrics","submissionId":"2","username":"admin","rating":null,"userRating":null},
+{"youtubeId":"W45DRy7M1no","title":"Boom Goes the Dynamite","submissionId":"3","username":"admin","rating":null,"userRating":null}]}
 ```
 
 ## getCurrentVideo:
@@ -61,11 +67,15 @@
     * The unique id for a video in the MeNext database.
   * username:
     * The username of the user that submitted the video to MeNext
+  * rating:
+    * The total vote standing of the video
+  * userRating:
+    * The vote that the current user made on the video
 
 * Example:
 
 ```json
-{"status":"success","":{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin"}}
+{"status":"success","video":{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","submissionId":"1","username":"admin","rating":null,"userRating":null}}
 ```
 
 # POST Requests:
@@ -86,15 +96,11 @@
 ### Returns:
 * Creates an account with the data provided
 * A JSON encoded associative array with the following key-value pairs:
-  * registerStat:
-    * "success" if the operation was successfull
-    * "alreadyExists" if the user already exists in the database
   * token:
     * The Session ID of the session maintaining the user data if the operation was successful.
-    * "-1" if the operation was unsuccessful.
 * Example:
 ```json
-{"registerStat":"success","token":"asdf1234"}
+{"status":"success","token":"asdf1234"}
 ```
 
 ## login:
@@ -116,10 +122,9 @@
 * A JSON encoded associative array with the following key-value pairs:
   * token:
     * The Session ID of the session maintaining the user data if the operation was successful.
-    * "-1" if the operation was unsuccessful.
 * Example:
 ```json
-{"token":"asdf1234"}
+{"status":"success","token":"asdf1234"}
 ```
 
 ## addVideo:
