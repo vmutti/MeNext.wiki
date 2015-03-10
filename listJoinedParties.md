@@ -1,5 +1,6 @@
 # Overview:
-* This call will return a list of parties that the current user has joined
+* This call will return a list of parties that the current user has joined.
+
 # Takes:
 * action:
   * "listJoinedParties"
