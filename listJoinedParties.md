@@ -1,0 +1,26 @@
+# Overview:
+* This call will return a list of parties that the current user has joined
+# Takes:
+* action:
+  * "listJoinedParties"
+
+## Example:
+```json
+{"action":"listJoinedParties"}
+ ```
+
+# Returns:
+* An array of associative arrays describing parties the user has joined with the following key-value pairs as the value associated with the 'parties' key in the main array:
+  * partyId:
+    * The partyId of the joined party
+  * name:
+    * The name of the joined party
+  * username:
+    * The username of the user that created the party
+
+
+## Example:
+
+```json
+{"parties":[{"partyId":"5","name":"Open House","username":"kiana"},{"partyId":"9","name":"Graham Kaletsky","username":"Graham Kaletsky"},{"partyId":"13","name":"yhack","username":"Joshua Vittum Makinen"},{"partyId":"14","name":"study yo","username":"Andy Kakkaramadam"},{"partyId":"17","name":"Krusty Krab Pizza Party","username":"Jim Boulter"},{"partyId":"31","name":"Postering in the DCC","username":"Joshua Vittum Makinen"},{"partyId":"35","name":"Josh's place","username":"Joshua Vittum Makinen"},{"partyId":"49","name":"Tami's Party","username":"Tammy Vittum"},{"partyId":"50","name":"muzak","username":"Lou Kaletsky"},{"partyId":"53","name":"Power Grid","username":"Paul"},{"partyId":"64","name":"RCOS Hackathon","username":"seve"}],"status":"success"}
+```
