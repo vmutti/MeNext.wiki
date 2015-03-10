@@ -4,7 +4,7 @@ Marks a video as watched(must be party owner or submitter)
 * action:
   * "removeVideo"
 * submissionId:
-  * The unique submission ID of the video being marked.
+  * The unique submission ID of the video being removed.
 
 ## Example:
 ```json
