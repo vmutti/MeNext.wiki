@@ -1,8 +1,8 @@
 * [[API usage]]
   * GET Requests
-    * [[listVideos]]
+    * [[getCurrentVideo]]
     * [[listJoinedParties]]
     * [[listUnjoinedParties]]
-    * [[getCurrentVideo]]
+    * [[listVideos]]
   * POST Requests
     * [[addVideo]]
