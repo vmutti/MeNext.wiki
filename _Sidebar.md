@@ -9,3 +9,4 @@
     * [[addVideo]]
     * [[createParty]]
     * [[fbLogin]]
+    * [[joinParty]]
