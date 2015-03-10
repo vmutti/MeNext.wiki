@@ -1,5 +1,5 @@
 #Overview
-* This call will return the current user's login status including the userId, facebook Id, and 
+* This call will return the current user's login status including the user ID, Facebook ID, and whether a user is logged in at all.
 
 # Takes:
 * action:
