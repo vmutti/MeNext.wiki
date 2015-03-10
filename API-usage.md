@@ -1,7 +1,7 @@
 # General:
 * All Data requests go through handler.php
-* For testing purposes, you may use [this](http://vmutti.com/) which stays fairly up to date with the newest Github updates.
-* To maintain the session, either have cookies enabled or send the session id(see login) as either a POST or GET variable called `token`
+* For testing purposes, you may use [this](https://menext.me/) which stays fairly up to date with the newest Github updates.
+* To maintain the session, have cookies enabled
 * In general, these functions will return a JSON associative array with an key called 'status' that will either have a value of 'success' or 'failed'
 * If the status is 'failed', there may also be an array with the key of 'errors' that contains a list (probably only with one value) of error messages describing what went wrong.
 
@@ -9,10 +9,8 @@
 ## listVideos:
 ### Takes:
 * action:
-  * listVideos
+  * 'listVideos'
 * partyId:
-  * The partyId of the party you are currently in.
-* token(see General)
 
 #### Example:
 ```json
@@ -22,9 +20,11 @@
 ### Returns:
 * An array of associative arrays describing videos queued to play with the following key-value pairs as the value associated with the 'videos' key in the main array:
   * youtubeId:
-    * The Youtube ID of a video (for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
+    * The Youtube ID of a video (ex. for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
   * title:
     * The title for a video.
+  * thumbnail
+    * URL of the thumbnail of the video on YouTube
   * submissionId:
     * The unique id for a video in the MeNext database.
   * username:
@@ -33,8 +33,6 @@
     * The total vote standing of the video
   * userRating:
     * The vote that the current user made on the video
-
-
 
 * Example:
 
