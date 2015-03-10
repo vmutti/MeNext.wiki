@@ -6,7 +6,7 @@
 
 ## Example:
 ```json
-{"action":"listVideos","partyId":"1"}
+{"action":"getCurrentVideo","partyId":"1"}
  ```
 
 # Returns:
