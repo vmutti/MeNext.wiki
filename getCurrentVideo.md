@@ -1,6 +1,6 @@
 # Takes:
 * action:
-  * "listVideos"
+  * "getCurrentVideo"
 * partyId:
   * The partyId of the party being requested (ex. for "https://menext.me?partyId=35" this would be "35")
 
