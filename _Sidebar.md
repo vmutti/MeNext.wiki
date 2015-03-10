@@ -3,3 +3,4 @@
     * [[listVideos]]
     * [[getCurrentVideo]]
   * POST Requests
+    * [[addVideo]]
