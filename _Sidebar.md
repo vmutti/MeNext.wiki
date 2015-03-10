@@ -12,3 +12,4 @@
     * [[fbLogin]]
     * [[joinParty]]
     * [[login]]
+    * [[markVideoWatched]]
