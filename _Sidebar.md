@@ -7,3 +7,4 @@
     * [[loginStatus]]
   * POST Requests
     * [[addVideo]]
+    * [[fbLogin]]
