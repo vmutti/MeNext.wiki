@@ -10,3 +10,4 @@
     * [[createParty]]
     * [[fbLogin]]
     * [[joinParty]]
+    * [[login]]
