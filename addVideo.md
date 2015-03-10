@@ -10,7 +10,7 @@ Adds a video to a party's playlist.
 
 ## Example:
 ```json
-{"action":"listVideos","partyId":"1","youtubeId":"9UTQHKVqr54"}
+{"action":"addVideo","partyId":"1","youtubeId":"9UTQHKVqr54"}
  ```
 
 # Returns:
