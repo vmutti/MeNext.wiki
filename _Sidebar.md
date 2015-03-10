@@ -5,6 +5,7 @@
     * [[listUnjoinedParties]]
     * [[listVideos]]
     * [[loginStatus]]
+    * [[logOut]]
   * POST Requests
     * [[addVideo]]
     * [[createParty]]
