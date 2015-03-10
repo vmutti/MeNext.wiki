@@ -15,6 +15,7 @@ Adds a video to a party's playlist.
 
 # Returns:
 * nothing extra 
+
 ## Example:
 
 ```json
