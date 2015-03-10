@@ -10,7 +10,7 @@
  ```
 
 # Returns:
-* An array of associative arrays describing videos queued to play with the following key-value pairs as the value associated with the 'videos' key in the main array:
+* An associative array describing the video currently playing with the following key-value pairs as the value associated with the 'video' key in the main array:
   * youtubeId:
     * The Youtube ID of a video (ex. for "https://www.youtube.com/watch?v=Du0XUOEIQ7Y" this would be "Du0XUOEIQ7Y").
   * title:
@@ -35,5 +35,5 @@
 ## Example:
 
 ```json
-{"videos":[{"youtubeId":"7-NOZU2iPA8","title":"Jesus Is My Friend by Sonseed","thumbnail":"https:\/\/i.ytimg.com\/vi\/7-NOZU2iPA8\/default.jpg","submissionId":"53","submitterId":"1","username":"Joshua Vittum Makinen","started":"1","rating":"1","userRating":"1","canRemove":"1"},{"youtubeId":"qRuNxHqwazs","title":"Powerthirst","thumbnail":"https:\/\/i.ytimg.com\/vi\/qRuNxHqwazs\/default.jpg","submissionId":"54","submitterId":"1","username":"Joshua Vittum Makinen","started":"0","rating":"1","userRating":"1","canRemove":"1"},{"youtubeId":"4yk4lp2GTdE","title":"LISA- Don't Stop Or We'll Die (Paul Rust, Harris Wittels, Michael Cassady)","thumbnail":"https:\/\/i.ytimg.com\/vi\/4yk4lp2GTdE\/default.jpg","submissionId":"55","submitterId":"1","username":"Joshua Vittum Makinen","started":"0","rating":"1","userRating":"1","canRemove":"1"}],"status":"success"}
+{"video":{"youtubeId":"7-NOZU2iPA8","title":"Jesus Is My Friend by Sonseed","thumbnail":"https:\/\/i.ytimg.com\/vi\/7-NOZU2iPA8\/default.jpg","submissionId":"53","submitterId":"1","username":"Joshua Vittum Makinen","started":"1","rating":"1","userRating":"1","canRemove":"1"},"status":"success"}
 ```
