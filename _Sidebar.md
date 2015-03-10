@@ -13,3 +13,6 @@
     * [[joinParty]]
     * [[login]]
     * [[markVideoWatched]]
+    * [[register]]
+    * [[removeVideo]]
+    * [[vote]]
